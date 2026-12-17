@@ -60,7 +60,9 @@ class Query(QThread):
 class Window(QMainWindow):
     def __init__(self, db=None, *, portable_home=None):
         super().__init__()
-        self.setWindowTitle("Correos Tracker Pro  ·  2.0" + ("  ·  Portable" if portable_home else ""))
+        self.setWindowTitle(
+            "Correos Tracker Pro  ·  2.0.1" + ("  ·  Portable" if portable_home else "")
+        )
         self.setWindowIcon(QIcon(str(ROOT / "ui/icon.svg")))
         self.resize(1210, 840)
         self.setMinimumSize(980, 650)
@@ -107,7 +109,7 @@ class Window(QMainWindow):
         logo = label("")
         logo.setPixmap(self.windowIcon().pixmap(32, 32))
         nav.addLayout(row(logo, label("Tracker", "brand"), label("PRO", "mark"), None))
-        nav.addWidget(label("  Correos España     ·     2.0", "railnote"))
+        nav.addWidget(label("  Correos España     ·     2.0.1", "railnote"))
         nav.addSpacing(25)
         self.buttons = []
         self.titles = [
@@ -359,7 +361,18 @@ class Window(QMainWindow):
             self.fallback(str(exc))
 
     def fallback(self, msg):
-        self.import_dialog(error=msg + "\nPuedes abrir el localizador y pegar aquí su respuesta.")
+        dialog = QMessageBox(self)
+        dialog.setWindowTitle("Consulta de seguimiento")
+        dialog.setIcon(QMessageBox.Warning)
+        dialog.setText(str(msg))
+        retry = dialog.addButton("Reintentar", QMessageBox.AcceptRole)
+        browser = dialog.addButton("Localizador oficial", QMessageBox.ActionRole)
+        dialog.addButton("Cerrar", QMessageBox.RejectRole)
+        dialog.exec()
+        if dialog.clickedButton() is retry:
+            QTimer.singleShot(0, self.query)
+        elif dialog.clickedButton() is browser:
+            self.browser()
 
     def finished(self):
         self.fetch.setEnabled(True)
@@ -490,6 +503,8 @@ def main(portable_home=None):
         screen = app.primaryScreen().availableGeometry()
         win.resize(min(screen.width() - 30, 1210), min(screen.height() - 56, 840))
         win.show()
+        if "--actualizar" in sys.argv[1:]:
+            QTimer.singleShot(500, win.poll)
     except PermissionError as exc:
         message = (
             "Mueve el ejecutable a una carpeta con permiso de escritura." if portable_home else str(exc)

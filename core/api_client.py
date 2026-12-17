@@ -73,6 +73,14 @@ class Client:
                         if isinstance(value, str) and value:
                             headers["Authorization"] = "Bearer " + value
                     response = get()
+            if response.status_code == 204:
+                raise ValueError(
+                    "Correos no tiene resultados para este código. Comprueba el número de envío."
+                )
+            if response.status_code == 429:
+                raise ValueError(
+                    "Correos ha limitado temporalmente las consultas. Vuelve a intentarlo más tarde."
+                )
             if response.status_code != 200:
                 raise ValueError(
                     f"Correos respondió HTTP {response.status_code}. Puede requerir sesión o autorización."
@@ -88,7 +96,21 @@ class Client:
                 )
             parse(data)
             return data
-        except requests.RequestException as exc:
+        except requests.exceptions.JSONDecodeError as exc:
             raise ValueError(
-                "No se obtuvo una respuesta JSON válida. Comprueba la red o utiliza el localizador."
+                "La respuesta de Correos no contiene JSON válido. Inténtalo más tarde."
             ) from exc
+        except requests.exceptions.SSLError as exc:
+            raise ValueError("No se pudo verificar el certificado HTTPS de Correos.") from exc
+        except requests.exceptions.Timeout as exc:
+            raise ValueError("Se agotó el tiempo de espera al consultar Correos.") from exc
+        except requests.exceptions.ConnectionError as exc:
+            if "FileNotFoundError" in str(exc):
+                raise ValueError(
+                    "Falta un archivo necesario para iniciar HTTPS. Revisa la instalación."
+                ) from exc
+            raise ValueError(
+                "No se pudo establecer la conexión con Correos. Comprueba la red."
+            ) from exc
+        except requests.RequestException as exc:
+            raise ValueError("La petición a Correos no pudo completarse.") from exc

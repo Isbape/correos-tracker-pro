@@ -1,5 +1,6 @@
 """Crea un único EXE de Windows desde las fuentes y los recursos públicos."""
 
+import ssl
 import struct
 import subprocess
 import sys
@@ -94,7 +95,13 @@ def build():
     assets.extend(f"ui/icons/{k}.svg" for k in ("bell", "catalog", "diff", "home", "map", "ship"))
     for path in assets:
         args.extend(["--add-data", f"{ROOT / path}:{Path(path).parent}"])
+    # Algunas distribuciones de Python cargan este recurso junto a ssl.py
+    # al crear cualquier contexto TLS, antes de leer el almacén de certifi.
+    policy = Path(ssl.__file__).with_name("codex-rejected-cas.pem")
+    if policy.is_file():
+        args.extend(["--add-data", f"{policy}:."])
     subprocess.run([*args, str(ROOT / "portable.py")], check=True, cwd=ROOT)
+    subprocess.run([str(ROOT / "dist" / f"{NAME}.exe"), "--self-test"], check=True, timeout=120)
 
 
 if __name__ == "__main__":

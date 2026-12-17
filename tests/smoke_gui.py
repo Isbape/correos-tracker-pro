@@ -2,10 +2,12 @@
 
 import json
 import shutil
+import ssl
 import tempfile
 from pathlib import Path
 from unittest.mock import Mock, patch
 
+import requests
 from PySide6.QtCore import Qt
 from PySide6.QtTest import QTest
 from PySide6.QtWidgets import QApplication
@@ -23,6 +25,10 @@ def wait_for(predicate):
 
 
 def run():
+    # Comprobar el empaquetado TLS sin establecer conexiones externas.
+    context = ssl.create_default_context(cafile=requests.certs.where())
+    assert context.check_hostname and context.verify_mode == ssl.CERT_REQUIRED
+    assert context.cert_store_stats()["x509_ca"] > 0
     app = QApplication([])
     app.setStyle("Fusion")
     with tempfile.TemporaryDirectory() as d:

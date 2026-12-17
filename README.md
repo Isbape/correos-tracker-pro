@@ -18,6 +18,8 @@ Seguimiento de envíos de Correos España para **Windows x64**. Consulta un cód
 
 ## Primer inicio
 
+Para comprobar los envíos en curso una vez al iniciar, abre el ejecutable con el argumento `--actualizar`. Para mantener las consultas periódicas, marca **Avisos y ajustes → Revisar envíos sin entregar**, elige el intervalo y guarda. Esta opción es independiente de ntfy.
+
 **Ejecutable portátil.** Guarda `CorreosTrackerPro-Portable.exe` en una carpeta con permiso de escritura y ábrelo con doble clic. Incluye Python, Qt y el mapa provincial. En cada inicio extrae sus componentes a una carpeta temporal, por lo que puede tardar unos segundos.
 
 Al lado del ejecutable se crea `CorreosTrackerPro-Datos` con el historial, los catálogos y la caché del mapa. Para cambiar de ubicación cierra la aplicación y mueve ambos juntos. Si vas a compartir la aplicación, entrega solo el EXE. Al cambiar de equipo o de cuenta de Windows puede ser necesario volver a configurar ntfy. Esta edición utiliza su propio historial y no copia automáticamente los envíos de otras instalaciones.
