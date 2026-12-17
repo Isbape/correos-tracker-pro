@@ -58,14 +58,14 @@ class Query(QThread):
 
 
 class Window(QMainWindow):
-    def __init__(self, db=None):
+    def __init__(self, db=None, *, portable_home=None):
         super().__init__()
-        self.setWindowTitle("Correos Tracker Pro  ·  2.0")
+        self.setWindowTitle("Correos Tracker Pro  ·  2.0" + ("  ·  Portable" if portable_home else ""))
         self.setWindowIcon(QIcon(str(ROOT / "ui/icon.svg")))
         self.resize(1210, 840)
         self.setMinimumSize(980, 650)
         if db is None:
-            base = (
+            base = portable_home or (
                 Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local"))
                 / "CorreosTrackerPro"
             )
@@ -134,7 +134,7 @@ class Window(QMainWindow):
         nav.addSpacing(8)
         self.notify_state = label("", "railnote")
         nav.addWidget(self.notify_state)
-        nav.addWidget(label("Historial local", "railnote"))
+        nav.addWidget(label("Modo portátil" if portable_home else "Historial local", "railnote"))
         right = box(False, 13, 6)
         root.addLayout(right, 1)
         self.title = label("Seguimiento", "title")
@@ -469,7 +469,7 @@ class Window(QMainWindow):
         super().closeEvent(event)
 
 
-def main():
+def main(portable_home=None):
     app = QApplication(sys.argv)
     app.setStyle("Fusion")
     app.setFont(QFont("Segoe UI", 10))
@@ -479,10 +479,23 @@ def main():
     ):
         app.installTranslator(translator)
     try:
-        win = Window()
+        if portable_home:
+            from PySide6.QtWebEngineCore import QWebEngineProfile
+
+            portable_home.mkdir(exist_ok=True, parents=True)
+            profile = QWebEngineProfile.defaultProfile()
+            profile.setCachePath(str(portable_home / "cache"))
+            profile.setPersistentStoragePath(str(portable_home / "web"))
+        win = Window(portable_home=portable_home)
         screen = app.primaryScreen().availableGeometry()
         win.resize(min(screen.width() - 30, 1210), min(screen.height() - 56, 840))
         win.show()
+    except PermissionError as exc:
+        message = (
+            "Mueve el ejecutable a una carpeta con permiso de escritura." if portable_home else str(exc)
+        )
+        QMessageBox.critical(None, "No se puede escribir en esta carpeta", message)
+        return 1
     except Exception as exc:
         QMessageBox.critical(None, "No se pudo iniciar Correos Tracker Pro", str(exc))
         return 1

@@ -18,7 +18,11 @@ Seguimiento de envíos de Correos España para **Windows x64**. Consulta un cód
 
 ## Primer inicio
 
-Si tienes el archivo portátil de Windows, extrae la carpeta completa y abre **Iniciar.cmd**. Para ejecutar el código del repositorio, instala Python 3.12 de 64 bits con el lanzador de Windows y abre PowerShell en la carpeta del proyecto.
+**Ejecutable portátil.** Guarda `CorreosTrackerPro-Portable.exe` en una carpeta con permiso de escritura y ábrelo con doble clic. Incluye Python, Qt y el mapa provincial. En cada inicio extrae sus componentes a una carpeta temporal, por lo que puede tardar unos segundos.
+
+Al lado del ejecutable se crea `CorreosTrackerPro-Datos` con el historial, los catálogos y la caché del mapa. Para cambiar de ubicación cierra la aplicación y mueve ambos juntos. Si vas a compartir la aplicación, entrega solo el EXE. Al cambiar de equipo o de cuenta de Windows puede ser necesario volver a configurar ntfy. Esta edición utiliza su propio historial y no copia automáticamente los envíos de otras instalaciones.
+
+Si tienes el ZIP de la distribución anterior, extrae la carpeta completa y abre **Iniciar.cmd**. Para ejecutar el código del repositorio, instala Python 3.12 de 64 bits con el lanzador de Windows y abre PowerShell en la carpeta del proyecto.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -35,9 +39,22 @@ En los siguientes inicios puedes usar **Iniciar.cmd**. También se admite Python
 
 ## Datos y privacidad
 
-La aplicación guarda el historial y los catálogos editables en `%LOCALAPPDATA%\CorreosTrackerPro`. Las plantillas incluidas en Git se copian al perfil la primera vez. Las actualizaciones conservan las copias existentes. Si vienes de una versión que guardaba catálogos junto al ejecutable, consulta la [guía de migración](docs/guia.md#migrar-los-catálogos).
+La versión iniciada desde `main.py` guarda el historial y los catálogos en `%LOCALAPPDATA%\CorreosTrackerPro`. La edición portátil usa `CorreosTrackerPro-Datos` junto al EXE. Las plantillas se copian la primera vez. Las actualizaciones conservan las copias existentes. Consulta la [guía de migración](docs/guia.md#migrar-los-catálogos).
 
 El historial contiene las respuestas completas sin cifrado adicional. Los ajustes de ntfy se protegen con la cuenta de Windows. La revisión automática y las notificaciones están desactivadas al inicio. El mapa online solicita las teselas de la zona visible. Evita compartir bases de datos, capturas de envíos personales o tokens.
+
+## Compilar el ejecutable portátil
+
+Desde una copia limpia del repositorio en Windows x64, prepara el entorno indicado arriba y ejecuta estos comandos.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install PyInstaller==6.22.3
+.\.venv\Scripts\python.exe build_portable.py
+$test = Start-Process -FilePath .\dist\CorreosTrackerPro-Portable.exe -ArgumentList '--self-test' -WindowStyle Hidden -PassThru -Wait
+if ($test.ExitCode -ne 0) { throw 'Falló la prueba del ejecutable' }
+```
+
+La compilación toma los recursos de la aplicación y las plantillas públicas. No incluyas datos privados en los archivos de ejemplo. Distribuye el ejecutable de `dist` por separado de las fuentes.
 
 ## Pruebas
 

@@ -85,7 +85,7 @@ class Editor(QWidget):
         split.setSizes([350, 520])
         outer.addLayout(
             row(
-                label("Los cambios se guardan en tu perfil de Windows.", "muted"),
+                label("Los cambios se guardan en el catálogo local.", "muted"),
                 None,
                 button("Eliminar", self.delete),
                 button("Guardar cambios", self.save, "primary"),

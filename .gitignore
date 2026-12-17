@@ -25,6 +25,7 @@ dist/
 *.bak
 *.local.*
 /CorreosTrackerPro/
+/CorreosTrackerPro-Datos/
 *.json
 !/data/centers.json
 !/data/codired_overrides.json
