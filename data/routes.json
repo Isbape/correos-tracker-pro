@@ -1,0 +1,2810 @@
+[
+  {
+    "from": "28",
+    "to": "15",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "15",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "47",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "A-6",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "A-6",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "33",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "33",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "48",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "48",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "01",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "50",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "A-2",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "A-2",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "08",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "colon",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "colon",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "06",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "06",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "46",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "46",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "03",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "03",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "07",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "07",
+    "to": "28",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "41",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "41",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "18",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "18",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "29",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "29",
+    "to": "28",
+    "layer": "interzonal_estrella",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Radial de Madrid",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "35",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "35",
+    "to": "28",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "38",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "38",
+    "to": "28",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "15",
+    "to": "27",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "27",
+    "to": "15",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "15",
+    "to": "32",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "32",
+    "to": "15",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "15",
+    "to": "36",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "36",
+    "to": "15",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "05",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "05",
+    "to": "47",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "09",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "09",
+    "to": "47",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "24",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "24",
+    "to": "47",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "34",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "34",
+    "to": "47",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "37",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "37",
+    "to": "47",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "40",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "40",
+    "to": "47",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "49",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "49",
+    "to": "47",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "20",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "20",
+    "to": "01",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "26",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "26",
+    "to": "01",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "39",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "39",
+    "to": "01",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "22",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "22",
+    "to": "50",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "31",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "31",
+    "to": "50",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "42",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "42",
+    "to": "50",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "44",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "44",
+    "to": "50",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "17",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "17",
+    "to": "08",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "25",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "25",
+    "to": "08",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "43",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "43",
+    "to": "08",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "02",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "02",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "13",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "13",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "16",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "16",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "19",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "19",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "45",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "45",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "06",
+    "to": "10",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "10",
+    "to": "06",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "46",
+    "to": "12",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "12",
+    "to": "46",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "03",
+    "to": "30",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "30",
+    "to": "03",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "41",
+    "to": "11",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "11",
+    "to": "41",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "41",
+    "to": "14",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "14",
+    "to": "41",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "41",
+    "to": "21",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "21",
+    "to": "41",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "18",
+    "to": "04",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "04",
+    "to": "18",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "18",
+    "to": "23",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "23",
+    "to": "18",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Distribución provincial",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "29",
+    "to": "51",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "51",
+    "to": "29",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "51",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "51",
+    "to": "28",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "29",
+    "to": "52",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "52",
+    "to": "29",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "52",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "52",
+    "to": "28",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "46",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "46",
+    "to": "08",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "46",
+    "to": "03",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "03",
+    "to": "46",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "03",
+    "to": "30",
+    "layer": "corredor_transversal",
+    "vehicle": "camion_provincial",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "30",
+    "to": "03",
+    "layer": "corredor_transversal",
+    "vehicle": "camion_provincial",
+    "corridor": "Corredor Mediterráneo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "48",
+    "to": "01",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Eje norte",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "48",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Eje norte",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "50",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Eje norte",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "01",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Eje norte",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "08",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Eje norte",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "50",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Eje norte",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "15",
+    "to": "47",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Noroeste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "15",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Noroeste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "33",
+    "to": "47",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Noroeste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "33",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Noroeste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "06",
+    "to": "41",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Suroeste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "41",
+    "to": "06",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Suroeste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "18",
+    "to": "29",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Andalucía",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "29",
+    "to": "18",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Andalucía",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "18",
+    "to": "03",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Sureste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "03",
+    "to": "18",
+    "layer": "corredor_transversal",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Sureste",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "cam1",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "cam1",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "cam2",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "cam2",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "cam4",
+    "to": "28",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "cam4",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "cam50",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "cam50",
+    "to": "50",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "cli",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "08",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "oci",
+    "to": "28",
+    "layer": "internacional",
+    "vehicle": "camion_provincial",
+    "corridor": "Madrid-Barajas",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "oci",
+    "layer": "internacional",
+    "vehicle": "camion_provincial",
+    "corridor": "Madrid-Barajas",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "cti",
+    "to": "28",
+    "layer": "internacional",
+    "vehicle": "camion_provincial",
+    "corridor": "Madrid-Barajas",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "28",
+    "to": "cti",
+    "layer": "internacional",
+    "vehicle": "camion_provincial",
+    "corridor": "Madrid-Barajas",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "colon",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "colon",
+    "to": "08",
+    "layer": "zonal_cta_ctp",
+    "vehicle": "camion_provincial",
+    "corridor": "Enlace orientativo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "01",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "01",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "01",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "48",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "48",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "48",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "48",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "15",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "15",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "15",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "15",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "33",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "33",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "33",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "33",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "47",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "47",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "47",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "06",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "06",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "06",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "06",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "41",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "41",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "41",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "41",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "18",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "18",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "18",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "18",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "29",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "29",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "29",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "29",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "03",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "03",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "03",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "03",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "46",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "46",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "46",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "46",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "50",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "08",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "cli",
+    "to": "50",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "50",
+    "to": "cli",
+    "layer": "interzonal_abanico",
+    "vehicle": "trailer_nocturno",
+    "corridor": "Abanico de Barcelona",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1.35,
+    "editable_schedule": null
+  },
+  {
+    "from": "08",
+    "to": "07",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "07",
+    "to": "08",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "35",
+    "to": "38",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "38",
+    "to": "35",
+    "layer": "aereo_maritimo",
+    "vehicle": "avion_carga",
+    "corridor": "Puente aéreo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "07",
+    "to": "isla0",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla0",
+    "to": "07",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "07",
+    "to": "isla1",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla1",
+    "to": "07",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "07",
+    "to": "isla2",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla2",
+    "to": "07",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "35",
+    "to": "isla3",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla3",
+    "to": "35",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "35",
+    "to": "isla4",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla4",
+    "to": "35",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "38",
+    "to": "isla5",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla5",
+    "to": "38",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "38",
+    "to": "isla6",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla6",
+    "to": "38",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "38",
+    "to": "isla7",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "isla7",
+    "to": "38",
+    "layer": "aereo_maritimo",
+    "vehicle": "buque_ro_ro",
+    "corridor": "Enlace marítimo",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "49",
+    "to": "puebla",
+    "layer": "comarcal_ur",
+    "vehicle": "furgoneta_use",
+    "corridor": "Sanabria",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  },
+  {
+    "from": "puebla",
+    "to": "49348",
+    "layer": "ultima_milla_rural",
+    "vehicle": "cartero_rural",
+    "corridor": "La Carballeda",
+    "priority_support": [
+      "PK",
+      "PQ"
+    ],
+    "cost": 1,
+    "editable_schedule": null
+  }
+]

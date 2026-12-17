@@ -1,0 +1,1033 @@
+{
+  "15": {
+    "name": "CTA Santiago de Compostela",
+    "type": "CTA",
+    "province": "A Coruña",
+    "prefixes": [
+      "15",
+      "27",
+      "32",
+      "36"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.88,
+      -8.54
+    ],
+    "notes": "Deriva a CTP Lugo/Ourense/Pontevedra; ruta nocturna hacia Valladolid y Madrid."
+  },
+  "47": {
+    "name": "CTA Valladolid",
+    "type": "CTA",
+    "province": "Valladolid",
+    "prefixes": [
+      "05",
+      "09",
+      "24",
+      "34",
+      "37",
+      "40",
+      "47",
+      "49"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      41.65,
+      -4.73
+    ],
+    "notes": "Hub interior del noroeste (8 provincias); deriva a todos los CTP de CyL y conecta con Madrid y el norte."
+  },
+  "33": {
+    "name": "CTA Oviedo",
+    "type": "CTA",
+    "province": "Asturias",
+    "prefixes": [
+      "33"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      43.36,
+      -5.85
+    ],
+    "notes": "Sin máquina clasificadora FC (formato normalizado en otros equipos/manual); enlaza con Valladolid y eje cantábrico."
+  },
+  "48": {
+    "name": "CTA Bilbao (Etxarri)",
+    "type": "CTA",
+    "province": "Bizkaia",
+    "prefixes": [
+      "48"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      43.26,
+      -2.93
+    ],
+    "notes": "Alto volumen Gran Bilbao; enlaza con Vitoria para flujo nacional."
+  },
+  "01": {
+    "name": "CTA Vitoria (Júndiz)",
+    "type": "CTA",
+    "province": "Álava",
+    "prefixes": [
+      "01",
+      "20",
+      "26",
+      "39"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      42.85,
+      -2.67
+    ],
+    "notes": "Eje norte; nutre CTP San Sebastián, Logroño y Santander; conecta con Zaragoza y Madrid."
+  },
+  "50": {
+    "name": "CTA Zaragoza (PLAZA)",
+    "type": "CTA",
+    "province": "Zaragoza",
+    "prefixes": [
+      "22",
+      "31",
+      "42",
+      "44",
+      "50"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      41.64,
+      -1.0
+    ],
+    "notes": "Nudo estratégico norte-noreste-centro; deriva hacia Barcelona, Madrid y Vitoria. (5026894 verificado)."
+  },
+  "08": {
+    "name": "CTA Sant Cugat del Vallès",
+    "type": "CTA",
+    "province": "Barcelona",
+    "prefixes": [
+      "08",
+      "17",
+      "25",
+      "43"
+    ],
+    "area": "3. Noreste",
+    "coords": [
+      41.47,
+      2.08
+    ],
+    "notes": "Apoyado por CLI Zona Franca; lidera la red en abanico hacia el resto de España."
+  },
+  "colon": {
+    "name": "CTA Barcelona (Colón)",
+    "type": "CTA",
+    "province": "Barcelona",
+    "prefixes": [
+      "080"
+    ],
+    "area": "3. Noreste",
+    "coords": [
+      41.38,
+      2.18
+    ],
+    "notes": "Tratamiento manual y urbano de la línea básica de Barcelona ciudad."
+  },
+  "28": {
+    "name": "CTA Madrid (Vallecas)",
+    "type": "CTA",
+    "province": "Madrid",
+    "prefixes": [
+      "02",
+      "13",
+      "16",
+      "19",
+      "28",
+      "45"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.36,
+      -3.61
+    ],
+    "notes": "Corazón de la red en estrella; enlaza cada noche con los otros 17 CTA + CAM + CTI/OCI Barajas + CREL."
+  },
+  "06": {
+    "name": "CTA Mérida",
+    "type": "CTA",
+    "province": "Badajoz",
+    "prefixes": [
+      "06",
+      "10"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      38.92,
+      -6.34
+    ],
+    "notes": "Distribuye a CTP Cáceres y unidades de Badajoz; enlaza con Madrid y Sevilla."
+  },
+  "46": {
+    "name": "CTA Valencia",
+    "type": "CTA",
+    "province": "Valencia",
+    "prefixes": [
+      "12",
+      "46"
+    ],
+    "area": "5. Este",
+    "coords": [
+      39.47,
+      -0.38
+    ],
+    "notes": "Abastece CTP Castellón y área metropolitana; eje corredor mediterráneo."
+  },
+  "03": {
+    "name": "CTA Alicante",
+    "type": "CTA",
+    "province": "Alicante",
+    "prefixes": [
+      "03",
+      "30"
+    ],
+    "area": "5. Este",
+    "coords": [
+      38.35,
+      -0.49
+    ],
+    "notes": "Deriva a CTP Murcia; conecta con Valencia, Madrid y Granada."
+  },
+  "07": {
+    "name": "CTA Palma de Mallorca",
+    "type": "CTA",
+    "province": "Illes Balears",
+    "prefixes": [
+      "07"
+    ],
+    "area": "5. Este",
+    "coords": [
+      39.57,
+      2.65
+    ],
+    "notes": "Tráfico interinsular (aéreo/marítimo Ibiza, Menorca, Formentera); enlace aéreo con Madrid y Barcelona."
+  },
+  "41": {
+    "name": "CTA Sevilla",
+    "type": "CTA",
+    "province": "Sevilla",
+    "prefixes": [
+      "11",
+      "14",
+      "21",
+      "41"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      37.39,
+      -5.99
+    ],
+    "notes": "Hub del sur; deriva a CTP Cádiz, Córdoba y Huelva; enlaza con Madrid y Mérida."
+  },
+  "18": {
+    "name": "CTA Granada",
+    "type": "CTA",
+    "province": "Granada",
+    "prefixes": [
+      "04",
+      "18",
+      "23"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      37.18,
+      -3.6
+    ],
+    "notes": "Nutre CTP Almería y Jaén; conecta con Málaga, Alicante y Madrid."
+  },
+  "29": {
+    "name": "CTA Málaga",
+    "type": "CTA",
+    "province": "Málaga",
+    "prefixes": [
+      "29",
+      "51",
+      "52"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      36.72,
+      -4.42
+    ],
+    "notes": "Tráfico Costa del Sol + enlaces marítimos/aéreos hacia Ceuta y Melilla."
+  },
+  "35": {
+    "name": "CTA Las Palmas",
+    "type": "CTA",
+    "province": "Las Palmas",
+    "prefixes": [
+      "35"
+    ],
+    "area": "7. Insular",
+    "coords": [
+      28.12,
+      -15.43
+    ],
+    "notes": "Enlace interinsular Gran Canaria/Lanzarote/Fuerteventura y puente aéreo con Madrid y Tenerife."
+  },
+  "38": {
+    "name": "CTA S. C. de Tenerife",
+    "type": "CTA",
+    "province": "Santa Cruz de Tenerife",
+    "prefixes": [
+      "38"
+    ],
+    "area": "7. Insular",
+    "coords": [
+      28.46,
+      -16.25
+    ],
+    "notes": "Interinsular occidental (La Palma, La Gomera, El Hierro) y puente aéreo diario con Madrid-Barajas."
+  },
+  "27": {
+    "name": "CTP Lugo",
+    "type": "CTP",
+    "province": "Lugo",
+    "prefixes": [
+      "27"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      43.01,
+      -7.56
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "32": {
+    "name": "CTP Ourense",
+    "type": "CTP",
+    "province": "Ourense",
+    "prefixes": [
+      "32"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.34,
+      -7.86
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "36": {
+    "name": "CTP Pontevedra",
+    "type": "CTP",
+    "province": "Pontevedra",
+    "prefixes": [
+      "36"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.43,
+      -8.64
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "05": {
+    "name": "CTP Ávila",
+    "type": "CTP",
+    "province": "Ávila",
+    "prefixes": [
+      "05"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      40.66,
+      -4.7
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "09": {
+    "name": "CTP Burgos",
+    "type": "CTP",
+    "province": "Burgos",
+    "prefixes": [
+      "09"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.34,
+      -3.7
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "24": {
+    "name": "CTP León",
+    "type": "CTP",
+    "province": "León",
+    "prefixes": [
+      "24"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.6,
+      -5.57
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "34": {
+    "name": "CTP Palencia",
+    "type": "CTP",
+    "province": "Palencia",
+    "prefixes": [
+      "34"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.01,
+      -4.53
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "37": {
+    "name": "CTP Salamanca",
+    "type": "CTP",
+    "province": "Salamanca",
+    "prefixes": [
+      "37"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      40.97,
+      -5.66
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "40": {
+    "name": "CTP Segovia",
+    "type": "CTP",
+    "province": "Segovia",
+    "prefixes": [
+      "40"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      40.95,
+      -4.12
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "49": {
+    "name": "CTP Zamora",
+    "type": "CTP",
+    "province": "Zamora",
+    "prefixes": [
+      "49"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      41.5,
+      -5.75
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "20": {
+    "name": "CTP San Sebastián",
+    "type": "CTP",
+    "province": "Gipuzkoa",
+    "prefixes": [
+      "20"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      43.32,
+      -1.98
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "26": {
+    "name": "CTP Logroño",
+    "type": "CTP",
+    "province": "La Rioja",
+    "prefixes": [
+      "26"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      42.46,
+      -2.45
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "39": {
+    "name": "CTP Santander",
+    "type": "CTP",
+    "province": "Cantabria",
+    "prefixes": [
+      "39"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      43.46,
+      -3.8
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "22": {
+    "name": "CTP Huesca",
+    "type": "CTP",
+    "province": "Huesca",
+    "prefixes": [
+      "22"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      42.14,
+      -0.41
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "31": {
+    "name": "CTP Pamplona",
+    "type": "CTP",
+    "province": "Navarra",
+    "prefixes": [
+      "31"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      42.82,
+      -1.64
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "42": {
+    "name": "CTP Soria",
+    "type": "CTP",
+    "province": "Soria",
+    "prefixes": [
+      "42"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      41.76,
+      -2.47
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "44": {
+    "name": "CTP Teruel",
+    "type": "CTP",
+    "province": "Teruel",
+    "prefixes": [
+      "44"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      40.34,
+      -1.11
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "17": {
+    "name": "CTP Girona",
+    "type": "CTP",
+    "province": "Girona",
+    "prefixes": [
+      "17"
+    ],
+    "area": "3. Noreste",
+    "coords": [
+      41.98,
+      2.82
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "25": {
+    "name": "CTP Lleida",
+    "type": "CTP",
+    "province": "Lleida",
+    "prefixes": [
+      "25"
+    ],
+    "area": "3. Noreste",
+    "coords": [
+      41.62,
+      0.62
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "43": {
+    "name": "CTP Tarragona",
+    "type": "CTP",
+    "province": "Tarragona",
+    "prefixes": [
+      "43"
+    ],
+    "area": "3. Noreste",
+    "coords": [
+      41.12,
+      1.25
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "02": {
+    "name": "CTP Albacete",
+    "type": "CTP",
+    "province": "Albacete",
+    "prefixes": [
+      "02"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      38.99,
+      -1.86
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "13": {
+    "name": "CTP Ciudad Real",
+    "type": "CTP",
+    "province": "Ciudad Real",
+    "prefixes": [
+      "13"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      38.99,
+      -3.93
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "16": {
+    "name": "CTP Cuenca",
+    "type": "CTP",
+    "province": "Cuenca",
+    "prefixes": [
+      "16"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.07,
+      -2.14
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "19": {
+    "name": "CTP Guadalajara",
+    "type": "CTP",
+    "province": "Guadalajara",
+    "prefixes": [
+      "19"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.63,
+      -3.17
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "45": {
+    "name": "CTP Toledo",
+    "type": "CTP",
+    "province": "Toledo",
+    "prefixes": [
+      "45"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      39.86,
+      -4.03
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "10": {
+    "name": "CTP Cáceres",
+    "type": "CTP",
+    "province": "Cáceres",
+    "prefixes": [
+      "10"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      39.47,
+      -6.37
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "12": {
+    "name": "CTP Castellón",
+    "type": "CTP",
+    "province": "Castellón",
+    "prefixes": [
+      "12"
+    ],
+    "area": "5. Este",
+    "coords": [
+      39.99,
+      -0.04
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "30": {
+    "name": "CTP Murcia",
+    "type": "CTP",
+    "province": "Murcia",
+    "prefixes": [
+      "30"
+    ],
+    "area": "5. Este",
+    "coords": [
+      37.99,
+      -1.13
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "11": {
+    "name": "CTP Cádiz",
+    "type": "CTP",
+    "province": "Cádiz",
+    "prefixes": [
+      "11"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      36.53,
+      -6.29
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "14": {
+    "name": "CTP Córdoba",
+    "type": "CTP",
+    "province": "Córdoba",
+    "prefixes": [
+      "14"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      37.88,
+      -4.78
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "21": {
+    "name": "CTP Huelva",
+    "type": "CTP",
+    "province": "Huelva",
+    "prefixes": [
+      "21"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      37.26,
+      -6.95
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "04": {
+    "name": "CTP Almería",
+    "type": "CTP",
+    "province": "Almería",
+    "prefixes": [
+      "04"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      36.84,
+      -2.46
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "23": {
+    "name": "CTP Jaén",
+    "type": "CTP",
+    "province": "Jaén",
+    "prefixes": [
+      "23"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      37.77,
+      -3.79
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "51": {
+    "name": "CTP Ceuta",
+    "type": "CTP",
+    "province": "Ceuta",
+    "prefixes": [
+      "51"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      35.89,
+      -5.32
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "52": {
+    "name": "CTP Melilla",
+    "type": "CTP",
+    "province": "Melilla",
+    "prefixes": [
+      "52"
+    ],
+    "area": "6. Sur",
+    "coords": [
+      35.29,
+      -2.94
+    ],
+    "notes": "Referencia provincial aproximada. Centro concreto por confirmar."
+  },
+  "cli": {
+    "name": "CLI Zona Franca",
+    "type": "CLI",
+    "province": "Barcelona",
+    "prefixes": [
+      "08"
+    ],
+    "area": "3. Noreste",
+    "coords": [
+      41.34,
+      2.14
+    ],
+    "notes": "Grandes volúmenes y devoluciones"
+  },
+  "cam50": {
+    "name": "Unidad de Admisión Masiva / Centro de Admisión de Zaragoza",
+    "type": "CAM",
+    "province": "Zaragoza",
+    "prefixes": [
+      "50"
+    ],
+    "area": "2. Norte",
+    "coords": [
+      41.65,
+      -0.89
+    ],
+    "notes": "Admisión en origen. Posición de referencia municipal"
+  },
+  "oci": {
+    "name": "OCI–Rampa 7 · Madrid-Barajas",
+    "type": "OCI",
+    "province": "Madrid",
+    "prefixes": [
+      "28"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.48,
+      -3.56
+    ],
+    "notes": "Importación y tránsito aduanero"
+  },
+  "cti": {
+    "name": "CTI Madrid-Barajas",
+    "type": "CTI",
+    "province": "Madrid",
+    "prefixes": [
+      "28"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.46,
+      -3.57
+    ],
+    "notes": "Exportación internacional"
+  },
+  "crel": {
+    "name": "CREL Madrid",
+    "type": "CREL",
+    "province": "Madrid",
+    "prefixes": [
+      "28"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.41,
+      -3.7
+    ],
+    "notes": "Contenedores, jaulas y bandejas vacías"
+  },
+  "puebla": {
+    "name": "UR Puebla de Sanabria",
+    "type": "UR",
+    "province": "Zamora",
+    "prefixes": [
+      "49"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.055,
+      -6.635
+    ],
+    "notes": "Cabecera comarcal de referencia"
+  },
+  "49348": {
+    "name": "Rioconejos · 49348",
+    "type": "CP",
+    "province": "Zamora",
+    "prefixes": [
+      "49"
+    ],
+    "area": "1. Noroeste",
+    "coords": [
+      42.08,
+      -6.45
+    ],
+    "notes": "La Carballeda · referencia aproximada",
+    "postal": "49348",
+    "rural": true
+  },
+  "cam1": {
+    "name": "CAM",
+    "type": "CAM 1 · Madrid Vallecas",
+    "province": "Madrid",
+    "prefixes": [
+      "28"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.379999999999995,
+      -3.65
+    ],
+    "notes": "Referencia municipal · admisión masiva"
+  },
+  "cam2": {
+    "name": "CAM",
+    "type": "CAM 2 · Madrid",
+    "province": "Madrid",
+    "prefixes": [
+      "28"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.39,
+      -3.65
+    ],
+    "notes": "Referencia municipal · admisión masiva"
+  },
+  "cam4": {
+    "name": "CAM",
+    "type": "CAM 4 · Madrid",
+    "province": "Madrid",
+    "prefixes": [
+      "28"
+    ],
+    "area": "4. Centro",
+    "coords": [
+      40.41,
+      -3.65
+    ],
+    "notes": "Referencia municipal · admisión masiva"
+  },
+  "isla0": {
+    "name": "Ibiza · referencia insular",
+    "type": "CTL",
+    "province": "Illes Balears",
+    "prefixes": [
+      "07"
+    ],
+    "area": "5. Este",
+    "coords": [
+      38.91,
+      1.43
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  },
+  "isla1": {
+    "name": "Menorca · referencia insular",
+    "type": "CTL",
+    "province": "Illes Balears",
+    "prefixes": [
+      "07"
+    ],
+    "area": "5. Este",
+    "coords": [
+      39.89,
+      4.26
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  },
+  "isla2": {
+    "name": "Formentera · referencia insular",
+    "type": "CTL",
+    "province": "Illes Balears",
+    "prefixes": [
+      "07"
+    ],
+    "area": "5. Este",
+    "coords": [
+      38.7,
+      1.45
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  },
+  "isla3": {
+    "name": "Lanzarote · referencia insular",
+    "type": "CTL",
+    "province": "Las Palmas",
+    "prefixes": [
+      "35"
+    ],
+    "area": "7. Insular",
+    "coords": [
+      28.96,
+      -13.55
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  },
+  "isla4": {
+    "name": "Fuerteventura · referencia insular",
+    "type": "CTL",
+    "province": "Las Palmas",
+    "prefixes": [
+      "35"
+    ],
+    "area": "7. Insular",
+    "coords": [
+      28.5,
+      -13.86
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  },
+  "isla5": {
+    "name": "La Palma · referencia insular",
+    "type": "CTL",
+    "province": "Santa Cruz de Tenerife",
+    "prefixes": [
+      "38"
+    ],
+    "area": "7. Insular",
+    "coords": [
+      28.68,
+      -17.76
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  },
+  "isla6": {
+    "name": "La Gomera · referencia insular",
+    "type": "CTL",
+    "province": "Santa Cruz de Tenerife",
+    "prefixes": [
+      "38"
+    ],
+    "area": "7. Insular",
+    "coords": [
+      28.09,
+      -17.11
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  },
+  "isla7": {
+    "name": "El Hierro · referencia insular",
+    "type": "CTL",
+    "province": "Santa Cruz de Tenerife",
+    "prefixes": [
+      "38"
+    ],
+    "area": "7. Insular",
+    "coords": [
+      27.81,
+      -17.91
+    ],
+    "notes": "Nodo de modelado, sin centro exacto identificado"
+  }
+}

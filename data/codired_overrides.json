@@ -1,0 +1,14 @@
+{
+  "5026894": {
+    "center": "50",
+    "name": "CTA Zaragoza (PLAZA)",
+    "type": "CTA",
+    "notes": "Clasificación automatizada en cinta"
+  },
+  "5004996": {
+    "center": "cam50",
+    "name": "Unidad de Admisión Masiva / Centro de Admisión de Zaragoza",
+    "type": "CAM / Admisión",
+    "notes": "Alta y validación de admisión en origen"
+  }
+}

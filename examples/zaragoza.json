@@ -1,0 +1,75 @@
+{
+  "type": "expeditions",
+  "expedition": {
+    "refExpedition": null,
+    "referenceNumber": null,
+    "numPackages": null,
+    "packages": null
+  },
+  "shipment": [
+    {
+      "shipmentCode": "PKDEMO0000000010149348X",
+      "events": [
+        {
+          "eventDate": "02/04/2025",
+          "eventTime": "11:05:00",
+          "phase": "1",
+          "desPhase": "PRE-ADMISIÓN",
+          "colour": "V",
+          "summaryText": "Prerregistrado",
+          "extendedText": "Envío prerregistrado en los sistemas de Correos pendiente de depósito",
+          "actionWeb": null,
+          "actionWebParam": null,
+          "codired": null,
+          "emisiones": null
+        },
+        {
+          "eventDate": "02/04/2025",
+          "eventTime": "19:10:00",
+          "phase": "2",
+          "desPhase": "EN CAMINO",
+          "colour": "V",
+          "summaryText": "Clasificado",
+          "extendedText": "Envío clasificado en Centro Logístico",
+          "actionWeb": null,
+          "actionWebParam": null,
+          "codired": "5026894",
+          "emisiones": null
+        },
+        {
+          "eventDate": "02/04/2025",
+          "eventTime": "19:12:00",
+          "phase": "2",
+          "desPhase": "EN CAMINO",
+          "colour": "V",
+          "summaryText": "Admitido.",
+          "extendedText": "El envío ha tenido admisión en origen.",
+          "actionWeb": null,
+          "actionWebParam": null,
+          "codired": "5004996",
+          "emisiones": null
+        }
+      ],
+      "date_delivery_sum": null,
+      "associatedShipments": [],
+      "error": {
+        "errorCode": "0",
+        "errorDesc": ""
+      },
+      "expeditionCode": "PKDEMO000000001X",
+      "packagesTotal": "1",
+      "packageNumber": "1",
+      "num_order": null,
+      "modify": {
+        "callModify": true,
+        "isExpedition": true,
+        "shipmentCode": "PKDEMO000000001X"
+      },
+      "customs": {
+        "shipmentCode": "PKDEMO000000001X",
+        "callCustoms": false
+      },
+      "shipmenttrack": null
+    }
+  ]
+}

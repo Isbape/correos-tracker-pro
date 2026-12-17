@@ -1,0 +1,8 @@
+{
+  "url": "https://api1.correos.es/digital-services/searchengines/api/v1/envios",
+  "refresh_url": "",
+  "refresh_method": "POST",
+  "token_field": "access_token",
+  "headers": {"Accept": "application/json", "Accept-Language": "es-ES,es;q=0.9"},
+  "holidays": []
+}

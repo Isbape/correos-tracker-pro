@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.png binary
+ui/map/leaflet.* linguist-vendored
+ui/map/spain.js linguist-generated

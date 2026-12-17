@@ -1,0 +1,38 @@
+{
+  "PK": {
+    "name": "Paq Premium",
+    "priority": "Alta",
+    "hours": [
+      24,
+      48
+    ]
+  },
+  "PQ": {
+    "name": "Paq Estándar",
+    "priority": "Estándar",
+    "hours": [
+      48,
+      72
+    ]
+  },
+  "PA": {
+    "name": "No confirmado / editable",
+    "priority": "",
+    "hours": null
+  },
+  "CK": {
+    "name": "No confirmado / editable",
+    "priority": "",
+    "hours": null
+  },
+  "RF": {
+    "name": "No confirmado / editable",
+    "priority": "",
+    "hours": null
+  },
+  "CD": {
+    "name": "No confirmado / editable",
+    "priority": "",
+    "hours": null
+  }
+}
